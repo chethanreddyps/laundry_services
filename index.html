@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Services Hero Section</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <div class="navmain" id="logo">Logo</div>
+            <div class="navsections">
+                <div class="sections back" >Home</div>
+                <div class="sections back">Services</div>
+                <div class="sections back">About Us</div>
+                <div class="sections back">Contact Us</div>
+            </div>
+            <div class="navmain" id="username">Username</div>
+        </div>
+    </nav>
+    <main>
+        <div class="maine">
+            <div class="left">
+                <div id="her">
+                    Revitalize Your Clothes with Expert<br>
+                    <span id="ls">Laundry Services!</span>
+                </div>
+                <p id="main_p">From premium dry cleaning to swift wash and fold, we delver care and convenience.
+                    Schedule a pickup and rediscover the freshness of your cloths today!</p>
+                <div id="bookd"><a href="#Services" id="book"><ion-icon class="icone"
+                            name="storefront-outline"></ion-icon>Book a service today!</a></div>
+            </div>
+            <div class="right">
+                <img src="https://cdn3d.iconscout.com/3d/premium/thumb/laundry-3d-icon-png-download-8530782.png?f=webp"
+                    alt="Laundry Icon">
+            </div>
+        </div>
+        <div class="bottem1">
+            <h2>Our Achievement</h2>
+            <div>
+                <div>15+ </div>
+                <div class="div2">Laundry Services</div>
+            </div>
+            <div>
+                <div>240+ </div>
+                <div class="div2">Happy coustomers</div>
+            </div>
+            <div>
+                <div>2+ Yrs </div>
+                <div class="div2">Experience</div>
+            </div>
+        </div>
+    </main>
+    <section class="Services" id="Services">
+        <div class="ser_left">
+            <div class="top">
+                <h1>Our Services</h1>
+                <div>Click On The Add To Cart Button To Add The Servivce To Your Cart</div>
+            </div>
+            <div class="middle">
+                <div class="options">
+                    <div class="option">
+                        <div><img src="images/Cloth_dry.png" alt="cloth">Dry cleaning &bull; <span> &#8377;200.00
+                            </span></div>
+                        <a href="" class="for_div" id="Dry_Cleaning"
+                            onclick="toggleItemById('Dry_Cleaning', event , 200)">
+                            <div class="opt_text">Add Items </div>
+                            <div class="opt_icone"> <ion-icon name="add-circle-outline"></ion-icon></div>
+                        </a>
+                    </div>
+                    <div class="option">
+                        <div><img src="images/cloths_bascut.png" alt="cloth">Wash & Fold &bull; <span> &#8377;100.00
+                            </span></div>
+                        <a href="" class="for_div" id="Wash_fould" onclick="toggleItemById('Wash_fould', event , 100)">
+                            <div class="opt_text">Add Items </div>
+                            <div class="opt_icone"> <ion-icon name="add-circle-outline"></ion-icon></div>
+                        </a>
+                    </div>
+                    <div class="option">
+                        <div><img src="images/iron.png" alt="cloth">Ironing &bull; <span> &#8377;30.00 </span></div>
+                        <a href="" class="for_div" id="iron" onclick="toggleItemById('iron', event , 30)">
+                            <div class="opt_text">Add Items </div>
+                            <div class="opt_icone"> <ion-icon name="add-circle-outline"></ion-icon></div>
+                        </a>
+                    </div>
+                    <div class="option">
+                        <div><img src="images/leather.png" alt="cloth">Stain Removel &bull; <span> &#8377;500.00 </span>
+                        </div>
+                        <a href="" class="for_div" id="stain_removal"
+                            onclick="toggleItemById('stain_removal', event , 500)">
+                            <div class="opt_text">Add Items </div>
+                            <div class="opt_icone"> <ion-icon name="add-circle-outline"></ion-icon></div>
+                        </a>
+                    </div>
+                    <div class="option">
+                        <div><img src="images/staine.png" alt="cloth">Leather & Sueded Cleaning &bull; <span>
+                                &#8377;999.00 </span></div>
+                        <a href="" class="for_div" id="leather" onclick="toggleItemById('leather', event , 999)">
+                            <div class="opt_text">Add Items </div>
+                            <div class="opt_icone"> <ion-icon name="add-circle-outline"></ion-icon></div>
+                        </a>
+                    </div>
+                    <div class="option">
+                        <div><img src="images/wedding-dress.png" alt="cloth">Weadding Dress Cleaning &bull; <span>
+                                &#8377;2800.00 </span></div>
+                        <a href="" class="for_div" id="wedding_dress"
+                            onclick="toggleItemById('wedding_dress', event , 2800)">
+                            <div class="opt_text">Add Items </div>
+                            <div class="opt_icone"> <ion-icon name="add-circle-outline"></ion-icon></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottem">
+                <div class="bottem_icon"><ion-icon name="alert-circle-outline"></ion-icon></div>
+                <div class="bottem_text">Add the items to the cart and book now</div>
+            </div>
+        </div>
+        <div class="ser_right">
+            <div class="add_items">
+
+                <div class="add_items1">
+                    Added Items
+                </div>
+
+                <div class="add_items2">
+                    <div class="add_items_name">
+                        <div class="s_no">S.No</div>
+                        <div class="service_name">Service Name</div>
+                        <div class="price">Price</div>
+                    </div>
+                </div>
+                <div class="add_items3" id="itemsList">
+                    <div class="list_empty">
+                        <ion-icon name="information-circle-outline" class="centern"></ion-icon><br>
+                        <p class="lite_big">No Items Added</p><br>
+                        <p class="small_p">Add items to the cart from the services bar</p>
+                    </div>
+                </div>
+
+                <div class="add_items4">
+                    <div>Total Amount</div>
+                    <div class="total_amount" id="totalAmount">₹ </div>
+                </div>
+
+            </div>
+
+            <div class="book_now">
+                <h2>Book Now</h2>
+                <p>Full Name</p>
+                <input type="text" class="book_name" placeholder="  John Doe" onfocus="checkBeforeBooking()">
+                <div class="row email_number">
+                    <p>Email Id</p>
+                    <p id="phone_number">Phone Number</p>
+                </div>
+                <div class="row email_input">
+                    <input type="email" placeholder="  mailid@gmail.com" onfocus="showBookingWarningIfEmpty()">
+                    <input type="number" placeholder="  0000000000" onfocus="showBookingWarningIfEmpty()">
+                </div>
+                <a href="#" id="bookBtn" onclick="bookNow(event)">Book now</a>
+                <div class="empty">
+                    <p class="book_error" id="bookError" style="display:none;">
+                        <ion-icon name="information-circle-outline"></ion-icon>
+                        Add the items to the cart to book
+                    </p>
+
+                    <p class="book_success" id="bookSuccess" style="display:none;">
+                        <ion-icon name="information-circle-outline"></ion-icon>
+                        Email has been sent successfully
+                    </p>
+                    <!-- <p id="bookThankYou" style="display:none;color:#28a745;margin-top:8px;">
+                        Thank you For Booking the Service We will get back to you soon!
+                    </p> -->
+
+
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <section class="feedback">
+        <div class="feedback_1">
+            <div class="info">
+                <img src="images/smart-washing-machine.png" alt="smart-washing-machine">
+                <h3>Premium Services</h3>
+                <p>Elevate your wardrobe with our meticulous dry cleaning, ensuring garments look and feel as good as
+                    new.</p>
+            </div>
+            <div class="info">
+                <img src="images/support.png" alt="smart-washing-machine">
+                <h3>Quick Support</h3>
+                <p>We're committed to providing prompt solutions to ensure your experience is smooth and worry-free</p>
+            </div>
+            <div class="info">
+                <img src="images/pickup.png" alt="smart-washing-machine">
+                <h3>Hassle Free Dilvery</h3>
+                <p>Enjoy seamless service with our convenient pickup and delivery options, tailored to your schedule.
+                </p>
+            </div>
+            <div class="info">
+                <img src="images/handshake.png" alt="smart-washing-machine">
+                <h3>Affordable Prices</h3>
+                <p>Experience exceptional care without breaking the bank – our affordable prices make laundry day
+                    stress-free.</p>
+            </div>
+        </div>
+        <div class="feedback_2">
+            <div class="sub_text">
+                <div>
+                    <h1>Subscribe to our newsletter.</h1>
+                </div>
+            </div>
+            <div class="coloum">
+                <div class="f2_inp">
+                    <input type="text" placeholder=" Full Name">
+                    <input type="email" placeholder=" Email">
+                </div>
+                <div class="f2_a">
+                    <a href="#Subscribe" id="Subscribe">Subscribe</a>
+                </div>
+            </div>
+        </div>
+        <div class="feedback_3">
+            <div class="f3_1">
+                <h2>Logo </h2>
+                <br>
+                <h4>About Us</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, illum.</p>
+            </div>
+            <div class="f3_2">
+                <h3>Importent Links</h3>
+                <p>About Us</p>
+                <p>Contact Us</p>
+                <p>Privacy Policy</p>
+                <p>Terms of Use</p>
+                <p>Refound Policy</p>
+            </div>
+            <div class="f3_3">
+                <h3>Contact</h3>
+                <p>mail@site.com</p>
+                <p>+91 91234 56780</p>
+            </div>
+            <div class="f3_4">
+                <h3>Follow Us</h3>
+                <div>
+                    <ion-icon name="logo-instagram"></ion-icon>
+                    <ion-icon name="logo-facebook"></ion-icon>
+                    <ion-icon name="logo-twitter"></ion-icon>
+                    <ion-icon name="logo-youtube"></ion-icon>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>src = "https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js" ></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
